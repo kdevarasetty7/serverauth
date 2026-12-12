@@ -1,0 +1,66 @@
+# ServerAuth config. Use & for colour codes.
+
+timeout-seconds: 90         # kick players who haven't logged in/registered after this long
+min-password-length: 6
+max-login-attempts: 5       # kick after this many wrong passwords
+remind-every-seconds: 15    # how often the chat reminder repeats
+
+# Optional waiting spot for players who haven't logged in. Set it in-game with
+# /nauth setloginspawn. Players are sent back to where they were after logging in.
+# login-spawn:
+
+# Sidebar shown until the player logs in. Placeholders: %date%
+scoreboard:
+  enabled: true
+  title: "&c&lMY SERVER"
+  login-lines:
+    - "&7%date%"
+    - ""
+    - "&cWaiting for you to log in"
+    - ""
+    - "&fUseful commands:"
+    - "&c/login, /register"
+    - ""
+    - "&7play.yourserver.com"
+  register-lines:
+    - "&7%date%"
+    - ""
+    - "&cWaiting for you to register"
+    - ""
+    - "&fUseful commands:"
+    - "&c/register, /login"
+    - ""
+    - "&7play.yourserver.com"
+
+messages:
+  prefix: "&8[&c!&8] &7"
+  # Big title on screen (stays until they log in)
+  title-login: "&4&lLogin"
+  subtitle-login: "&7/login <password>"
+  title-register: "&4&lRegister"
+  subtitle-register: "&7/register <password> <password>"
+  # Action bar countdown above the hotbar
+  actionbar-login: "&cYou have %seconds% seconds to login."
+  actionbar-register: "&cYou have %seconds% seconds to register."
+  # Chat messages
+  join-register: "&7Register using the command &c/register <password> <password>&7."
+  join-login: "&7Login using the command &c/login <password>&7."
+  remind-register: "&7Register using the command &c/register <password> <password>&7."
+  remind-login: "&7Login using the command &c/login <password>&7."
+  registered: "&aAccount created. Welcome!"
+  logged-in: "&aLogged in. Welcome back!"
+  already-authed: "&cYou are already logged in."
+  already-registered: "&cYou already have an account. Use /login <password>"
+  not-registered: "&cYou don't have an account yet. Use /register <password> <password>"
+  usage-register: "&cUsage: /register <password> <confirmPassword>"
+  usage-login: "&cUsage: /login <password>"
+  usage-changepw: "&cUsage: /changepassword <oldPassword> <newPassword>"
+  password-mismatch: "&cThe passwords do not match."
+  password-short: "&cPassword must be at least %min% characters."
+  password-wrong: "&cWrong password. (%left% attempts left)"
+  too-many-attempts: "&cToo many wrong passwords."
+  timeout-kick: "&cYou took too long to log in."
+  must-login: "&cYou must log in first!"
+  changed-password: "&aPassword changed."
+  bad-username: "&cYour username may only contain letters, numbers and underscores (3-16 characters)."
+  error: "&cSomething went wrong. Please tell staff."
