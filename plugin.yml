@@ -1,0 +1,29 @@
+name: ServerAuth
+version: 1.0.0
+main: dev.serverauth.ServerAuth
+api-version: '1.20'
+description: Register/login system (Java + Eaglercraft)
+author: You
+
+commands:
+  register:
+    description: Create your account
+    usage: /register <password> <confirmPassword>
+    aliases: [reg]
+  login:
+    description: Log in to your account
+    usage: /login <password>
+    aliases: [l]
+  changepassword:
+    description: Change your password
+    usage: /changepassword <oldPassword> <newPassword>
+    aliases: [changepw]
+  nauth:
+    description: ServerAuth admin command
+    usage: /nauth <unregister|setloginspawn|reload> [player]
+    permission: serverauth.admin
+
+permissions:
+  serverauth.admin:
+    description: Manage player accounts
+    default: op
