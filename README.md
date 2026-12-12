@@ -20,7 +20,7 @@ players.
 ## Requirements
 
 - Paper or Spigot 1.20.x, Java 17+
-- For Eaglercraft players: [EaglercraftXServer](https://github.com/lax1dude/eaglercraftx-1.8)
+- For Eaglercraft players: [EaglercraftXServer](https://github.com/lax1dude/eaglerxserver)
   (or EaglerXBungee / EaglerXVelocity on a proxy)
 - Offline mode (`online-mode=false`), since Eaglercraft players have no Mojang accounts
 - ViaVersion + ViaBackwards on newer servers so 1.8-based Eaglercraft clients can join
